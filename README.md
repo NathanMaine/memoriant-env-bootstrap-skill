@@ -25,15 +25,13 @@ Built on the methodology of [`NathanMaine/devex-env-bootstrap-agent`](https://gi
 
 ### Claude Code
 
-```bash
-claude mcp add memoriant-env-bootstrap-skill
-```
-
-Or clone locally:
+Clone into your skills directory; Claude Code loads it on the next session as `memoriant-env-bootstrap-skill@skills-dir`:
 
 ```bash
-git clone https://github.com/NathanMaine/memoriant-env-bootstrap-skill ~/.claude/plugins/memoriant-env-bootstrap-skill
+git clone https://github.com/NathanMaine/memoriant-env-bootstrap-skill ~/.claude/skills/memoriant-env-bootstrap-skill
 ```
+
+Or, for a single session, run `claude --plugin-dir <path-to-clone>`.
 
 ### Codex CLI
 

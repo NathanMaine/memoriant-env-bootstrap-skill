@@ -33,7 +33,7 @@
     }
   ],
   "install": {
-    "claude_code": "claude mcp add memoriant-env-bootstrap-skill",
+    "claude_code": "git clone https://github.com/NathanMaine/memoriant-env-bootstrap-skill ~/.claude/skills/memoriant-env-bootstrap-skill",
     "codex": "codex install NathanMaine/memoriant-env-bootstrap-skill",
     "gemini": "gemini extension install NathanMaine/memoriant-env-bootstrap-skill"
   }

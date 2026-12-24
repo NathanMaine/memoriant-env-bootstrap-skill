@@ -51,7 +51,7 @@ The goal is to eliminate the "days of setup" problem for new contributors. The g
 | `package.json` + `package-lock.json` | `npm install` |
 | `package.json` + `yarn.lock` | `yarn install` |
 | `package.json` + `pnpm-lock.yaml` | `pnpm install` |
-| `.nvmrc` | `nvm use` |
+| `.nvmrc` | `. "${NVM_DIR:-$HOME/.nvm}/nvm.sh" --no-use && nvm install` |
 | `.node-version` | Read version, instruct `nvm install <version>` |
 
 ### Rust
@@ -272,7 +272,7 @@ User: "Generate ONBOARDING.md and bootstrap.sh for ./frontend"
 
 Detected: `package.json` + `pnpm-lock.yaml`, `.nvmrc` (20), `docker-compose.yml`, `.env.example`.
 
-Output: `bootstrap.sh` that runs `nvm use`, `pnpm install`, copies `.env`, and starts Docker Compose. `ONBOARDING.md` includes manual Docker credential step.
+Output: `bootstrap.sh` that loads nvm, runs `nvm install`, `pnpm install`, copies `.env`, and starts Docker Compose. `ONBOARDING.md` includes manual Docker credential step.
 
 ### Example 3 — Rust project
 
