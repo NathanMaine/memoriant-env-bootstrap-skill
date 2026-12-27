@@ -10,6 +10,20 @@ Built on the methodology of [`NathanMaine/devex-env-bootstrap-agent`](https://gi
 
 ---
 
+<!-- current-status:start -->
+## Current status
+
+Last update applied: 2026-12-27.
+
+**Changed in this update**
+
+- Updated `.gitignore`.
+
+**Checked**
+
+- On macOS: 4 tests pass.
+<!-- current-status:end -->
+
 ## What It Does
 
 1. Walks the project directory collecting signal files: `requirements.txt`, `package.json`, `Cargo.toml`, `go.mod`, `Dockerfile`, `.env.example`, and more.
